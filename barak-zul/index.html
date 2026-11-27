@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Forge de l'Âme de Barak-Zûl — Dossier de maîtrise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <div class="topin">
+    <div class="brand"><div class="sigil">⚒</div><div><strong>Barak-Zûl — Dossier de maîtrise</strong><small>La Forge de l'Âme · Ptolus · Cypher System</small></div></div>
+    <div class="searchbox">
+      <input type="search" id="search" placeholder="Rechercher (touche /) : salle, PNJ, indice, objet…" autocomplete="off">
+      <div class="results" id="results" hidden></div>
+    </div>
+    <div class="actions">
+      <button class="btn" id="save">✓ Sauvegarder</button>
+      <button class="btn" id="export">↓ Export JSON</button>
+      <button class="btn" id="import">↑ Import JSON</button>
+      <div class="menuwrap"><button class="btn" id="tools">Outils ▾</button>
+        <div class="menu" id="toolsMenu" hidden>
+          <button data-tool="print-session">Imprimer la fiche de séance</button>
+          <button data-tool="print-journal">Imprimer le journal</button>
+          <button data-tool="print-all">Imprimer le dossier complet</button>
+          <hr>
+          <button data-tool="new">Nouvelle séance (remise à zéro)</button>
+          <button data-tool="wipe">Tout réinitialiser…</button>
+        </div></div>
+      <input accept=".json,application/json" hidden id="file" type="file">
+    </div>
+  </div>
+  <div class="statusbar" id="statusbar"></div>
+</header>
+<div class="layout">
+  <nav class="nav" id="nav"></nav>
+  <main id="main"></main>
+</div>
+<div class="toast" id="toast">Sauvegardé</div>
+
+<!-- Données puis contenu (un fichier par onglet) -->
+<script src="data.js"></script>
+<script src="content/overview.js"></script>
+<script src="content/contract.js"></script>
+<script src="content/route.js"></script>
+<script src="content/timeline.js"></script>
+<script src="content/enclave.js"></script>
+<script src="content/clues.js"></script>
+<script src="content/npcs.js"></script>
+<script src="content/crisis.js"></script>
+<script src="content/endings.js"></script>
+<script src="content/session.js"></script>
+<script src="content/whatif.js"></script>
+<script src="content/journal.js"></script>
+<script src="content/pcs.js"></script>
+
+<!-- Modules (l'ordre définit l'ordre d'initialisation) -->
+<script src="js/core.js"></script>
+<script src="js/clock.js"></script>
+<script src="js/clues.js"></script>
+<script src="js/rooms.js"></script>
+<script src="js/encounters.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/journal.js"></script>
+<script src="js/pcs.js"></script>
+<script src="js/dice.js"></script>
+<script src="js/statusbar.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/search.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
