@@ -16,7 +16,7 @@
     if (!confirm(msg)) return;
     BZ.exportJSON();
     const s = BZ.store;
-    Object.assign(s, { rooms: {}, current: '', enc: {}, timer: { elapsed: 0, running: false, since: 0 } });
+    Object.assign(s, { rooms: {}, current: '', enc: {}, timer: { elapsed: 0, running: false, since: 0 }, game: { base: 0, running: false, since: 0, scale: 10, show: true } });
     $$('[data-clue]').forEach(e => { e.checked = false; });
     const r = $('input[name=clock][value="0"]'); if (r) r.checked = true;
     if (full) {
