@@ -258,10 +258,10 @@ input[type=number]{background:#111719;color:var(--txt);border:1px solid var(--li
 .encmap .mn.sm{font-size:11px}
 .flow{stroke-dasharray:8 6;animation:flow 1.4s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-28}}
-.mapn path,.mapn circle{fill:#242e31;stroke-width:2}
-.mapn:hover path,.mapn:hover circle{fill:#2f3c40}
+.mapn path,.mapn circle{fill:rgba(36,46,49,.8);stroke-width:2}
+.mapn:hover path,.mapn:hover circle{fill:rgba(47,60,64,.9)}
 .mapn path.k-gold,.mapn circle.k-gold{stroke:var(--gold)}.mapn path.k-life,.mapn circle.k-life{stroke:#8a9a9c}.mapn path.k-res,.mapn circle.k-res{stroke:var(--green)}.mapn path.k-work,.mapn circle.k-work{stroke:var(--blue)}.mapn path.k-core,.mapn circle.k-core{stroke:var(--red)}.mapn path.k-secret,.mapn circle.k-secret{stroke:#b79ad6;stroke-dasharray:6 4}
-.mapn.done path,.mapn.done circle{fill:#26382d}
+.mapn.done path,.mapn.done circle{fill:rgba(38,56,45,.85)}
 .mapn.cur path,.mapn.cur circle{fill:#3a3320;stroke:#fff;stroke-width:3}
 .mk{pointer-events:none}
 .mk circle{stroke:#fff;stroke-width:2}
@@ -272,3 +272,10 @@ input[type=number]{background:#111719;color:var(--txt);border:1px solid var(--li
 .maptools b{font-variant-numeric:tabular-nums;font-size:16px}
 .maptools select{background:#171f21;color:var(--txt);border:1px solid var(--line);border-radius:6px;padding:2px 4px}
 @media print,(prefers-reduced-motion:reduce){.flow{animation:none}}
+
+/* ---- Rivière souterraine, nouvelles salles, portes ---- */
+.encmap .river-band{stroke:#2f6d8c;stroke-width:12;opacity:.5;stroke-linejoin:round;stroke-linecap:round}
+.encmap .river-core{stroke:#7fc3e6;stroke-width:2.5;opacity:.9;stroke-linejoin:round}
+.encmap .river-chev{fill:#9fd4ee;opacity:.85}
+.encmap .grille{stroke:#cfd8d8;stroke-width:2.5}
+.encmap .door2{stroke:#dfe7e7;stroke-width:4;opacity:.9}
