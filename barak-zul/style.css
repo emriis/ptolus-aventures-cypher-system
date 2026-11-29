@@ -279,3 +279,10 @@ input[type=number]{background:#111719;color:var(--txt);border:1px solid var(--li
 .encmap .river-chev{fill:#9fd4ee;opacity:.85}
 .encmap .grille{stroke:#cfd8d8;stroke-width:2.5}
 .encmap .door2{stroke:#dfe7e7;stroke-width:4;opacity:.9}
+
+/* ---- Fiches de salle : ordre de présentation à la table ---- */
+details .rm-meta{font-size:12.5px;color:var(--muted);margin:2px 0 6px}
+details h4.rm-h{margin:14px 0 5px;padding-bottom:3px;border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--gold)}
+details blockquote.rm-read{margin:6px 0 4px;padding:9px 13px;border-left:3px solid var(--gold);background:#2c281f;border-radius:0 8px 8px 0;font-style:italic;font-size:13.5px}
+details .rm ul,details .rm ol{margin:4px 0 8px 18px;padding:0}
+details .rm li{font-size:13px;margin:2px 0}
