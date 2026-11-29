@@ -13,7 +13,7 @@ Source 3 : ..." style="min-height:130px"></textarea></div></div>
 <label class="source"><input data-clue="" type="checkbox"/><span>Une plaque du hall E1 ou du mémorial E5 indique que l’atelier fut fermé après la mort du maître.</span></label>
 <label class="source"><input data-clue="" type="checkbox"/><span>La dernière page du journal conservé en E9 ou E11 parle de la « dernière veille » et du fait qu’il ne reviendra pas vérifier le circuit.</span></label></div>
 <div class="clue" data-group=""><div class="cluehead"><h3>6. Les sentinelles protègent l'installation ; elles ne sont pas des tueuses</h3><span class="count">0 / 3 sources</span></div>
-<label class="source"><input data-clue="" type="checkbox"/><span>La commandante, à T2 ou E1, avertit, attend un signal et tente de repousser les intrus au lieu de les poursuivre.</span></label>
+<label class="source"><input data-clue="" type="checkbox"/><span>La sentinelle de commandement, à T2 ou E1, avertit, attend un signal et tente de repousser les intrus au lieu de les poursuivre.</span></label>
 <label class="source"><input data-clue="" type="checkbox"/><span>Harl rapporte que l’automate a secouru l’ouvrier et n’a pas attaqué la première équipe.</span></label>
 <label class="source"><input data-clue="" type="checkbox"/><span>Une plaque de protocole en E1, E6 ou E9 indique « protéger l’atelier, contenir les intrusions, escorter les blessés ».</span></label></div>
 <div class="clue" data-group=""><div class="cluehead"><h3>7. Alya a une volonté propre et doit choisir son avenir</h3><span class="count">0 / 3 sources</span></div>
