@@ -1,4 +1,4 @@
-/* Carte circulaire : temps de jeu (distinct du chronomètre réel), ronde de la commandante et tournée d'Alya. */
+/* Carte circulaire : temps de jeu (distinct du chronomètre réel), ronde de la sentinelle de commandement et tournée d'Alya. */
 (function () {
   const BZ = window.BZ, $ = BZ.$, $$ = BZ.$$;
   const G = () => BZ.store.game;
@@ -49,7 +49,7 @@
     const ps = at(sent, m), pa = at(route, m);
     place($('#mkSent'), ps); place($('#mkAlya'), pa);
     $('#mkSent').style.display = $('#mkAlya').style.display = g.show ? '' : 'none';
-    $('#gtWhere').textContent = say('Commandante', ps) + '  ·  ' + say('Alya', pa);
+    $('#gtWhere').textContent = say('Sentinelle de commandement', ps) + '  ·  ' + say('Alya', pa);
   }
 
   BZ.inits.push(() => {
