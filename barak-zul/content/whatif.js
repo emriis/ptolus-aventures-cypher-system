@@ -3,11 +3,11 @@ BZ.content.whatif=`<div class="section"><div><h2>Et si ? — imprévus à table<
 <div class="grid">
 <div class="card red"><h3>Les PJ attaquent Alya d'emblée</h3>
 <p><strong>Signal :</strong> méfiance, peur de l'automate, ordre de la Guilde pris au pied de la lettre.</p>
-<p><strong>Réponse :</strong> Alya se défend sans chercher à tuer et tente de parler ; chaque coup porté fait monter l'horloge de crise d'un cran, car le Cœur réagit à sa détresse. Les sentinelles se rapprochent.</p>
+<p><strong>Réponse :</strong> Alya se défend sans chercher à tuer et tente de parler ; chaque coup porté fait avancer l'horloge de crise d'un stade, car le Cœur réagit à sa détresse (voir Horloge de crise, « Ce qui fait avancer »). Les sentinelles se rapprochent.</p>
 <p><strong>Garde-fou :</strong> laisse une pause de dialogue après le premier échange pour que les PJ comprennent qu'elle est une personne.</p></div>
 <div class="card red"><h3>Les PJ veulent extraire le Cœur tout de suite</h3>
 <p><strong>Signal :</strong> demande directe d'Odran, cupidité, ou simple raccourci.</p>
-<p><strong>Réponse :</strong> avant tout geste, rappelle ce qui est observable : les chaînes de cuivre reliées à Alya, l'état des vannes. Offre un avertissement clair, puis laisse les conséquences s'appliquer (horloge +2, Alya en danger).</p>
+<p><strong>Réponse :</strong> avant tout geste, rappelle ce qui est observable : les chaînes de cuivre reliées à Alya, l'état des vannes. Offre un avertissement clair, puis laisse les conséquences s'appliquer (horloge +2 stades, Alya en danger).</p>
 <p><strong>Garde-fou :</strong> les indices 3 et 4 doivent leur être redonnés par l'environnement si besoin (voir « Révélations » du tableau de bord).</p></div>
 <div class="card gold"><h3>Il manque des révélations / les PJ sont perdus</h3>
 <p><strong>Signal :</strong> 20 minutes sans progrès, discussions qui tournent en rond.</p>
@@ -15,7 +15,7 @@ BZ.content.whatif=`<div class="section"><div><h2>Et si ? — imprévus à table<
 <p><strong>Garde-fou :</strong> trois sources indépendantes suffisent à établir une révélation ; ne demande jamais de jet pour trouver l'information essentielle.</p></div>
 <div class="card gold"><h3>L'horloge atteint 6</h3>
 <p><strong>Signal :</strong> compteur à 6/6 dans la barre d'état.</p>
-<p><strong>Réponse :</strong> défaillance majeure : débordement localisé, gros danger dans la salle courante, évacuation ou action décisive imposée. Les PJ ont encore une action pour agir.</p>
+<p><strong>Réponse :</strong> défaillance majeure (stade 6) : le confinement cède partiellement. Un seul sursaut de pression survient (défense niveau 5, 4 dégâts ou perte d'un objet si l'on est exposé), puis le système reste récupérable : les trois étapes de stabilisation sont toujours possibles (voir Horloge de crise). Les PJ ont encore une action pour agir.</p>
 <p><strong>Garde-fou :</strong> ne déclenche pas automatiquement le sacrifice d'Alya ; elle ne choisit cette option que si les PJ ont compris les conséquences.</p></div>
 <div class="card blue"><h3>Les PJ ignorent l'enclave et veulent repartir avec l'automate</h3>
 <p><strong>Réponse :</strong> ils peuvent le faire, mais Alya n'est pas un automate à emporter : elle est liée au Cœur. Elle refuse ou s'effondre, et la crise s'aggrave derrière eux. Le contrat se complique : rapport à faire, Odran à convaincre.</p>
