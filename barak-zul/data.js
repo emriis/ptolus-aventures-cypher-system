@@ -8,7 +8,6 @@ BZ.data = {
   tabs: [
     { id: 'session',  icon: '✎', label: 'Séance (tableau de bord)', group: 'play' },
     { id: 'journal',  icon: '☰', label: 'Journal de séance',        group: 'play' },
-    { id: 'pcs',      icon: '♞', label: 'Joueurs (PJ)',             group: 'play' },
     { id: 'route',    icon: '➤', label: 'Chemin vers Barak-Zûl',    group: 'play' },
     { id: 'enclave',  icon: '⚒', label: 'Enclave & exploration',    group: 'play' },
     { id: 'crisis',   icon: '◉', label: 'Horloge de crise',         group: 'play' },

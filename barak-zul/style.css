@@ -200,7 +200,7 @@ body.table .hero,body.table .lead,body.table .navlabel[data-group=ctx],body.tabl
 @media(max-width:900px){.statusbar{padding:0 12px 8px}.sb.right{margin-left:0}}
 
 
-/* ---- Outils, journal, PJ, dés, impression ciblée ---- */
+/* ---- Outils, journal, dés, impression ciblée ---- */
 .menuwrap{position:relative}
 .menu{position:absolute;right:0;top:calc(100% + 6px);min-width:270px;background:#141b1e;border:1px solid var(--gold);border-radius:10px;box-shadow:0 12px 30px #000a;z-index:30;padding:4px}
 .menu button{display:block;width:100%;text-align:left;background:none;border:0;color:var(--txt);padding:8px 10px;border-radius:6px;cursor:pointer}
@@ -217,13 +217,6 @@ body.table .hero,body.table .lead,body.table .navlabel[data-group=ctx],body.tabl
 .jr.k-dec{border-left-color:var(--gold)}.jr.k-inc{border-left-color:#c0705f}.jr.k-auto{opacity:.8;border-left-color:#45636a}
 .jm{display:flex;flex-direction:column;font-size:12px}.jk{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
 .jx{white-space:pre-wrap;word-break:break-word}
-.pc .pch{display:flex;gap:6px;align-items:center}.pc .pch input{font-weight:700}
-.pools{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
-.pool{background:#111719;border:1px solid var(--line);border-radius:8px;padding:6px;text-align:center}
-.pool b{font-size:22px}.pool b.zero{color:#e08a7a}
-.pmax{width:46px!important;padding:2px 4px!important;display:inline-block}
-.pcrow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.pcrow label{font-size:12px;color:var(--muted)}
-.pc.dmg-1{border-color:#a1804c}.pc.dmg-2{border-color:#c0705f}.pc.dmg-3{border-color:#e08a7a;opacity:.7}
 .dice{position:fixed;right:14px;top:calc(var(--hh,100px) + 8px);width:310px;background:#141b1e;border:1px solid var(--gold);border-radius:10px;padding:10px 12px;box-shadow:0 12px 30px #000a;z-index:25}
 .dice h4{margin:0 0 6px}.drow{display:flex;gap:6px;flex-wrap:wrap}.drow select{flex:1}
 .dhist{margin-top:8px;font-size:13px}.dh{padding:4px 0;border-top:1px solid var(--line)}.dh.old{opacity:.6}
@@ -236,9 +229,6 @@ body[data-print=session] #dashboard .btn,body[data-print=session] #dashboard sel
 .jr{background:white;color:#111;border:1px solid #aaa;break-inside:avoid}
 }
 input[type=number]{background:#111719;color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:6px 8px;width:100%}
-.pool>div{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:nowrap}
-.pmax{width:48px!important}
-.pcrow label{display:flex;flex-direction:column;gap:3px}
 
 /* ---- Carte circulaire, trajets et temps de jeu ---- */
 .encmap{max-width:900px;margin:0 auto}

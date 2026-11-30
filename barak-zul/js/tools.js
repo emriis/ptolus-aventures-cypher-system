@@ -11,8 +11,8 @@
   }
 
   function reset(full) {
-    const msg = full ? 'Tout effacer (horloge, indices, salles, rencontres, notes, journal, PJ) ? Une sauvegarde JSON sera d’abord téléchargée.'
-      : 'Nouvelle séance : remet à zéro horloge, indices, salles, rencontres, chronomètres et cases de suivi (notes écrites, journal et PJ conservés). Une sauvegarde JSON sera d’abord téléchargée.';
+    const msg = full ? 'Tout effacer (horloge, indices, salles, rencontres, notes, journal) ? Une sauvegarde JSON sera d’abord téléchargée.'
+      : 'Nouvelle séance : remet à zéro horloge, indices, salles, rencontres, chronomètres et cases de suivi (notes écrites et journal conservés). Une sauvegarde JSON sera d’abord téléchargée.';
     if (!confirm(msg)) return;
     BZ.exportJSON();
     if (BZ.undo) BZ.undo.mark(full ? 'Tout réinitialiser' : 'Nouvelle séance');
@@ -22,7 +22,7 @@
     $$('[data-save]').forEach(e => { if (e.type === 'checkbox') e.checked = false; });
     const r = $('input[name=clock][value="0"]'); if (r) r.checked = true;
     if (full) {
-      s.journal = []; s.pcs = [];
+      s.journal = [];
       $$('[data-save]').forEach(e => { if (e.type === 'checkbox') e.checked = false; else e.value = ''; });
     }
     BZ.rebase = true;
@@ -69,7 +69,7 @@
   function testEnd(restore) {
     const raw = localStorage.getItem(TKEY); if (!raw) return;
     if (restore) {
-      if (!confirm('Terminer le test et restaurer l’état d’avant (horloge, indices, salles, rencontres, notes, journal, PJ, chronomètres) ?')) return;
+      if (!confirm('Terminer le test et restaurer l’état d’avant (horloge, indices, salles, rencontres, notes, journal, chronomètres) ?')) return;
       BZ.apply(JSON.parse(raw)); BZ.rebase = true;
     } else if (!confirm('Terminer le test en gardant tout ce qui a été modifié ?')) return;
     localStorage.removeItem(TKEY);

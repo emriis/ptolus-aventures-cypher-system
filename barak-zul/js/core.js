@@ -11,7 +11,6 @@
     timer: { elapsed: 0, running: false, since: 0 },
     game: { base: 0, running: false, since: 0, scale: 10, show: true, link: false, ref: 0 }, // temps de jeu de la carte (minutes), distinct du chronomètre
     journal: [],      // [{ t, m, k, x }] horodatage, chrono, type, texte
-    pcs: [],          // personnages-joueurs
     ui: { table: false, font: 0, tab: '' }
   };
 
