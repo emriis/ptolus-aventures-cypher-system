@@ -84,7 +84,7 @@
         hint = `<div class="hint">Relance possible : <em>${esc(t)}</em> <button class="btn mini" data-act="give" data-ci="${clueBoxes.length - 1}">✓ donnée</button></div>`;
       }
       return `<div class="rv ${cls}"><div class="rvh"><strong>${esc(g.title)}</strong><span class="rvs">${g.found}/${g.total} · ${lab}</span></div>${hint}</div>`;
-    }).join('') + '<p class="small muted"><a href="#" data-goto="clues">Détail des sources et révélations 5 à 7 →</a></p>';
+    }).join('') + '<p class="small muted"><a href="#" data-goto="clues">Détail des sources et révélations 5 à 8 →</a></p>';
   }
 
   function encBody() {
