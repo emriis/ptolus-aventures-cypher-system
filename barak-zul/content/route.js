@@ -151,7 +151,7 @@ BZ.content.route=`<div class="section"><div><h2>Chemin vers Barak-Zûl</h2></div
 <h4 class="rm-h">À lire aux joueurs</h4>
 <blockquote class="rm-read">Voir le texte de la voie C (porte de bronze, niches, cliquetis, rune rouge). La sentinelle de commandement avertit d'abord par des cliquetis, une rune qui s'allume sur son torse et une injonction naine répétée.</blockquote>
 <h4 class="rm-h">Ce que les PJ remarquent</h4>
-<ul><li><strong>La sentinelle de commandement :</strong> automate plus grand et plus lourd que les unités ordinaires. Il commande la porte, analyse les intrus et coordonne les auxiliaires. Il cherche à repousser les intrus et à protéger l'installation, pas à les tuer.</li><li><strong>Deux auxiliaires :</strong> niveau 5 chacune, en veille dans les alcôves, sans initiative d'attaquer tant que le protocole d'alerte n'est pas déclenché.</li></ul>
+<ul><li><strong>La sentinelle de commandement :</strong> automate plus grand et plus lourd que les unités ordinaires, d'environ 2,10 m. Il commande la porte, analyse les intrus et coordonne les auxiliaires. Il cherche à repousser les intrus et à protéger l'installation, pas à les tuer.</li><li><strong>Deux auxiliaires :</strong> d'environ 1,60 m, niveau 5 chacune, en veille dans les alcôves, sans initiative d'attaquer tant que le protocole d'alerte n'est pas déclenché.</li></ul>
 <h4 class="rm-h">Ce qui peut se produire</h4>
 <p><strong>Profils Cypher.</strong></p>
 <ul>
