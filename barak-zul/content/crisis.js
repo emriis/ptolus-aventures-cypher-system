@@ -26,7 +26,7 @@ BZ.content.crisis=`<div class="section"><div><h2>Horloge de crise du Cœur</h2><
 <tr><td>Manifestation énergétique non contenue</td><td>E14</td></tr>
 <tr><td>Enclume frappée hors rythme (masse, violence) ; elle brouille aussi le pouls</td><td>E12</td></tr>
 <tr><td>Mauvaise manœuvre des vannes (assèche E3 ou sature E12) : +1 possible, à ton appréciation</td><td>E4</td></tr>
-<tr><td>Coup porté à Alya : +1 par coup. Geste dangereux malgré un avertissement clair : +2</td><td>Et si…</td></tr>
+<tr><td>Coup porté à Alya : +1 par coup. Geste dangereux malgré un avertissement clair, dont une tentative d'extraction du Cœur : +2</td><td>Et si…</td></tr>
 <tr><td><strong>Due au temps :</strong> refroidissement de la forge coupé longtemps</td><td>E4, E12</td></tr>
 <tr><td><strong>Due au temps :</strong> quitter la chambre sans sécuriser le système, environ 10 min de délai (dès le stade 3)</td><td>E14</td></tr>
 <tr><td><strong>Due au temps :</strong> s'attarder vraiment sur le trajet (hésitations longues, échecs enchaînés)</td><td>Route</td></tr>

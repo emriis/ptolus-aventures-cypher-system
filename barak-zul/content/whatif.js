@@ -7,7 +7,7 @@ BZ.content.whatif=`<div class="section"><div><h2>Et si ? — imprévus à table<
 <p><strong>Garde-fou :</strong> laisse une pause de dialogue après le premier échange pour que les PJ comprennent qu'elle est une personne.</p></div>
 <div class="card red"><h3>Les PJ veulent extraire le Cœur tout de suite</h3>
 <p><strong>Signal :</strong> demande directe d'Odran, cupidité, ou simple raccourci.</p>
-<p><strong>Réponse :</strong> avant tout geste, rappelle ce qui est observable : les chaînes de cuivre reliées à Alya, l'état des vannes. Offre un avertissement clair, puis laisse les conséquences s'appliquer (horloge +2 stades, Alya en danger).</p>
+<p><strong>Réponse :</strong> avant tout geste, rappelle ce qui est observable : les chaînes de cuivre reliées à Alya, l'état des vannes. Offre un avertissement clair, puis laisse les conséquences s'appliquer (tentative d'extraction du C&oelig;ur apr&egrave;s avertissement : horloge +2 stades, voir Horloge de crise ; Alya en danger).</p>
 <p><strong>Garde-fou :</strong> les indices 3 et 4 doivent leur être redonnés par l'environnement si besoin (voir « Révélations » du tableau de bord).</p></div>
 <div class="card gold"><h3>Il manque des révélations / les PJ sont perdus</h3>
 <p><strong>Signal :</strong> 20 minutes sans progrès, discussions qui tournent en rond.</p>
@@ -18,7 +18,7 @@ BZ.content.whatif=`<div class="section"><div><h2>Et si ? — imprévus à table<
 <p><strong>Réponse :</strong> défaillance majeure (stade 6) : le confinement cède partiellement. Un seul sursaut de pression survient (défense niveau 5, 4 dégâts ou perte d'un objet si l'on est exposé), puis le système reste récupérable : les trois étapes de stabilisation sont toujours possibles (voir Horloge de crise). Les PJ ont encore une action pour agir.</p>
 <p><strong>Garde-fou :</strong> ne déclenche pas automatiquement le sacrifice d'Alya ; elle ne choisit cette option que si les PJ ont compris les conséquences.</p></div>
 <div class="card blue"><h3>Les PJ ignorent l'enclave et veulent repartir avec l'automate</h3>
-<p><strong>Réponse :</strong> ils peuvent le faire, mais Alya n'est pas un automate à emporter : elle est liée au Cœur. Elle refuse ou s'effondre, et la crise s'aggrave derrière eux. Le contrat se complique : rapport à faire, Odran à convaincre.</p>
+<p><strong>Réponse :</strong> ils peuvent le faire, mais Alya n'est pas un automate à emporter : elle est liée au Cœur. Elle refuse ou s'effondre, et la crise s'aggrave derrière eux. Le contrat se complique : rapport à faire, Odran à convaincre ; la mission « remplie autrement » vaut une prime de 300 po négociable (voir Décisions & issues).</p>
 <p><strong>Garde-fou :</strong> propose le retour comme une décision à part entière (voir « Décisions &amp; issues »), pas comme un échec.</p></div>
 <div class="card blue"><h3>Combat qui tourne mal pour les PJ</h3>
 <p><strong>Réponse :</strong> les sentinelles ne tuent pas pour tuer : neutralisation, entrave ou expulsion. Un PJ à 0 est capturé ou repoussé, pas éliminé. Alya peut intervenir pour réduire l'escalade.</p>
@@ -29,7 +29,7 @@ BZ.content.whatif=`<div class="section"><div><h2>Et si ? — imprévus à table<
 <p><strong>Réponse :</strong> si les PJ ont aidé ou ignoré les gobelins, cela change leur accueil au retour (Harl, Jevic). Utilise ces PNJ pour glisser un indice ou une pression extérieure.</p>
 <p><strong>Garde-fou :</strong> les PNJ transmettent des informations, ils ne résolvent pas la scène à la place des PJ.</p></div>
 <div class="card"><h3>La séance est trop longue</h3>
-<p>Réduis les rencontres : une seule complication par passage. Fais gagner les révélations par observation directe. Passe au Cœur (E14) dès que trois révélations sont établies.</p></div>
+<p>Réduis les rencontres : une seule complication par passage. Fais gagner les révélations par observation directe. Passe au Cœur (E14) dès que les révélations 3 et 4 sont établies.</p></div>
 <div class="card"><h3>La séance est trop courte</h3>
 <p>Ferme la séance sur la décision principale (stabiliser / extraire / préserver) et note l'état de l'horloge. Reprends au prochain tour avec la scène d'ouverture et un rappel du dernier événement du journal.</p></div>
 </div>
