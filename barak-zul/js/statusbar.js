@@ -13,7 +13,7 @@
     const roomOpts = '<option value="">— aucune —</option>' + BZ.rooms.list.map(r => `<option value="${r.id}">${r.id} — ${esc(r.name)}</option>`).join('');
     $('#statusbar').innerHTML = `
       <div class="sb"><span class="sbl">Horloge</span><button class="btn mini" id="sbDown">−</button><b id="sbClock">0/6</b><button class="btn mini" id="sbUp">+</button><span id="sbClockName" class="sbn"></span></div>
-      <div class="sb"><span class="sbl">Révélations</span><b id="sbRev">0/7</b><span class="sbl">Sources</span><b id="sbSrc">0/0</b></div>
+      <div class="sb"><span class="sbl">Révélations</span><b id="sbRev">0/8</b><span class="sbl">Sources</span><b id="sbSrc">0/0</b></div>
       <div class="sb"><span class="sbl">Salle</span><select id="sbRoom">${roomOpts}</select><span class="sbl">Explorées</span><b id="sbExp">0/0</b></div>
       <div class="sb"><span class="sbl">⏱</span><b id="sbTime">0:00</b><button class="btn mini" id="sbPlay">▶</button><button class="btn mini" id="sbResetT" title="Remettre à zéro">↺</button></div>
       <div class="sb right"><button class="btn mini" id="sbTable" title="Masque le contexte et replie les fiches">Mode table</button>
