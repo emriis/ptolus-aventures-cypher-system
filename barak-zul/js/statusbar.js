@@ -30,7 +30,7 @@
       if (t.running) { t.elapsed += Date.now() - t.since; t.running = false; } else { t.since = Date.now(); t.running = true; }
       BZ.commit();
     };
-    $('#sbResetT').onclick = () => { if (confirm('Remettre le chronomètre à zéro ?')) { Object.assign(BZ.store.timer, { elapsed: 0, running: false, since: 0 }); BZ.commit(); } };
+    $('#sbResetT').onclick = () => { if (confirm('Remettre le chronomètre à zéro ?')) { if (BZ.undo) BZ.undo.mark('Chronomètre'); if (BZ.game) BZ.game.onTimerReset(); Object.assign(BZ.store.timer, { elapsed: 0, running: false, since: 0 }); BZ.commit(); } };
 
     tick = setInterval(() => { if (BZ.store.timer.running) $('#sbTime').textContent = fmt(elapsed()); }, 1000);
     // Les menus fixes (nav, résultats) se calent sous l'en-tête, dont la hauteur varie

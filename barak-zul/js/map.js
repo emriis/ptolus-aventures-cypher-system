@@ -2,7 +2,10 @@
 (function () {
   const BZ = window.BZ, $ = BZ.$, $$ = BZ.$$;
   const G = () => BZ.store.game;
-  const gameMin = () => { const g = G(); return g.base + (g.running ? (Date.now() - g.since) / 60000 * g.scale : 0); };
+  const timerMs = () => { const t = BZ.store.timer; return t.elapsed + (t.running ? Date.now() - t.since : 0); };
+  // Temps de jeu : soit son propre minuteur (Auto), soit lié au chronomètre du bandeau (link) à la vitesse choisie.
+  const gameMin = () => { const g = G(); return g.base + (g.link ? (timerMs() - g.ref) / 60000 * g.scale : g.running ? (Date.now() - g.since) / 60000 * g.scale : 0); };
+  BZ.game = { min: gameMin, onTimerReset() { const g = G(); if (g.link) { g.base = gameMin(); g.ref = 0; } } };
   const fmt = m => { const t = Math.max(0, Math.floor(m)); return Math.floor(t / 60) + ' h ' + String(t % 60).padStart(2, '0'); };
 
   // Prépare un trajet : points {x, y, label, stay}, durée de cycle, aller-retour éventuel
@@ -41,7 +44,9 @@
     const g = G(); if (!g || !sent) return;
     const m = gameMin();
     $('#gtTime').textContent = fmt(m);
-    $('#gtPlay').textContent = g.running ? '⏸ Pause' : '▶ Auto';
+    $('#gtPlay').textContent = g.link ? '⏱ lié' : g.running ? '⏸ Pause' : '▶ Auto';
+    $('#gtPlay').disabled = !!g.link;
+    $('#gtLink').checked = !!g.link;
     $('#gtScale').value = String(g.scale);
     $('#gtShow').checked = !!g.show;
     const st = BZ.clock ? BZ.clock.get() : 0;
@@ -58,12 +63,14 @@
     alya = [0, 1, 2].map(i => build(JSON.parse($('#rtAlya').dataset['s' + i])));
 
     const upd = fn => { fn(G()); BZ.commit(); };
-    $$('.maptools [data-gt]').forEach(b => { b.onclick = () => upd(g => { g.base = Math.max(0, gameMin() + Number(b.dataset.gt)); if (g.running) g.since = Date.now(); }); });
-    $('#gtPlay').onclick = () => upd(g => { if (g.running) { g.base = gameMin(); g.running = false; } else { g.since = Date.now(); g.running = true; } });
-    $('#gtReset').onclick = () => { if (confirm('Remettre le temps de jeu à 0 h 00 ?')) upd(g => { g.base = 0; g.running = false; g.since = 0; }); };
-    $('#gtScale').onchange = e => upd(g => { g.base = gameMin(); if (g.running) g.since = Date.now(); g.scale = Number(e.target.value); });
+    $('#gtScale').closest('label').insertAdjacentHTML('afterend', '<label class="sbl" title="Le temps de jeu avance quand le chronomètre ⏱ du bandeau tourne, à la vitesse choisie"><input type="checkbox" id="gtLink"> suit le ⏱ du bandeau</label>');
+    $$('.maptools [data-gt]').forEach(b => { b.onclick = () => upd(g => { g.base = Math.max(0, gameMin() + Number(b.dataset.gt)); if (g.running) g.since = Date.now(); if (g.link) g.ref = timerMs(); }); });
+    $('#gtPlay').onclick = () => upd(g => { if (g.link) return; if (g.running) { g.base = gameMin(); g.running = false; } else { g.since = Date.now(); g.running = true; } });
+    $('#gtReset').onclick = () => { if (confirm('Remettre le temps de jeu à 0 h 00 ?')) { if (BZ.undo) BZ.undo.mark('Temps de jeu'); upd(g => { g.base = 0; g.running = false; g.since = 0; g.ref = timerMs(); }); } };
+    $('#gtScale').onchange = e => upd(g => { g.base = gameMin(); if (g.running) g.since = Date.now(); if (g.link) g.ref = timerMs(); g.scale = Number(e.target.value); });
+    $('#gtLink').onchange = e => upd(g => { const m = gameMin(); g.link = e.target.checked; g.base = m; g.running = false; g.since = 0; g.ref = timerMs(); });
     $('#gtShow').onchange = e => upd(g => { g.show = e.target.checked; });
-    setInterval(() => { if (G().running) render(); }, 1000);
+    setInterval(() => { if (G().running || (G().link && BZ.store.timer.running)) render(); }, 1000);
   });
 
   BZ.renderers.push(render);

@@ -26,6 +26,20 @@
           <hr>
           <button data-tool="new">Nouvelle séance (remise à zéro)</button>
           <button data-tool="wipe">Tout réinitialiser…</button>
+          <hr>
+          <small class="menulabel">Remettre à zéro seulement…</small>
+          <button data-tool="rz-timers">Chronomètres (⏱ et temps de jeu)</button>
+          <button data-tool="rz-clock">Horloge de crise</button>
+          <button data-tool="rz-clues">Indices</button>
+          <button data-tool="rz-rooms">Salles explorées</button>
+          <button data-tool="rz-enc">Rencontres</button>
+          <button data-tool="rz-fields">Champs de suivi (route, enclave)</button>
+          <hr>
+          <small class="menulabel">Tester sans risque</small>
+          <button data-tool="test-start">Commencer un test (mémoriser l'état)</button>
+          <button data-tool="test-restore" hidden>Terminer le test : restaurer l'état d'avant</button>
+          <button data-tool="test-keep" hidden>Terminer le test : garder les changements</button>
+          <button data-tool="undo">↶ Annuler la dernière action</button>
         </div></div>
       <input accept=".json,application/json" hidden id="file" type="file">
     </div>
@@ -68,6 +82,7 @@
 <script src="js/dice.js"></script>
 <script src="js/statusbar.js"></script>
 <script src="js/tools.js"></script>
+<script src="js/undo.js"></script>
 <script src="js/search.js"></script>
 <script src="js/route.js"></script>
 <script src="js/main.js"></script>
