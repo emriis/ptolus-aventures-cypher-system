@@ -206,6 +206,11 @@ body.table .hero,body.table .lead,body.table .navlabel[data-group=ctx],body.tabl
 .menu button{display:block;width:100%;text-align:left;background:none;border:0;color:var(--txt);padding:8px 10px;border-radius:6px;cursor:pointer}
 .menu button:hover{background:var(--panel2)}
 .menu hr{border:0;border-top:1px solid var(--line);margin:4px 0}
+.menu .menulabel{display:block;padding:4px 10px 2px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.menu button[hidden]{display:none}
+.testbar{max-width:1450px;margin:0 auto;padding:6px 20px;background:#4a2f12;border-top:1px solid var(--gold);color:#ffd9a0;font-size:13px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.testbar[hidden]{display:none}
+#gtPlay:disabled{opacity:.6;cursor:default}
 .jform{display:flex;gap:8px}.jform select{width:130px}.jform input{flex:1}
 .jtools{display:flex;gap:8px;margin-top:8px;align-items:center}.jtools select{width:170px}
 .jr{position:relative;display:grid;grid-template-columns:150px 1fr auto;gap:10px;align-items:start;padding:8px 10px;margin-top:6px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--line);border-radius:8px}
