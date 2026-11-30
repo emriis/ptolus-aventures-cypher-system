@@ -15,6 +15,7 @@ Nommer les fichiers générés selon la colonne « Fichier » pour les retrouver
 | Forge de Thorek | E12 | `enclave/forge-thorek.png` |
 | Chambre du Cœur | E14 | `enclave/chambre-coeur.png` |
 | Bassin de trempe | E18 | `enclave/bassin-trempe.png` |
+| Salle des diapasons et Seuil (MJ) | E19 | `enclave/seuil.png` |
 
 ### Vue d'ensemble de la rotonde
 
@@ -43,6 +44,10 @@ A circular chamber with four massive confinement pillars of pale stone and bronz
 ### Bassin de trempe
 
 A deep stone basin filled with steaming water, blades and metal parts half-submerged, a grated outlet at the bottom, dim red light from the forge in the background, an iron grate partly blocking a channel. Dark fantasy, painterly, muted palette, no characters.
+
+### Salle des diapasons et Seuil (MJ seulement)
+
+A hidden underground chamber with rows of tuning forks of all sizes hanging from the ceiling, each with a silver plaque, a towering black-patinated giant tuning fork at the center, a stone table with a dial, and beneath it a dwarven transfer circle carved into the floor with four rune plates arranged around it, faint violet light rising from the circle, a small detuned fork set apart with a hammered plaque, a low humming glow in the air. Dark fantasy, painterly, muted palette, no characters, symmetrical composition.
 
 ## Chemin vers Barak-Zûl
 

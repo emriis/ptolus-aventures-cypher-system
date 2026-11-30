@@ -28,6 +28,10 @@ BZ.content.whatif=`<div class="section"><div><h2>Et si ? — imprévus à table<
 <div class="card green"><h3>Les gobelins récupérateurs et la Guilde</h3>
 <p><strong>Réponse :</strong> si les PJ ont aidé ou ignoré les gobelins, cela change leur accueil au retour (Harl, Jevic). Utilise ces PNJ pour glisser un indice ou une pression extérieure.</p>
 <p><strong>Garde-fou :</strong> les PNJ transmettent des informations, ils ne résolvent pas la scène à la place des PJ.</p></div>
+<div class="card red"><h3>Les PJ activent le Seuil</h3>
+<p><strong>Signal :</strong> les PJ ont trouvé la zone sous la table de pierre d'E19 et veulent réaccorder le diapason désaccordé ou frapper le diapason-mère.</p>
+<p><strong>Réponse :</strong> annonce le signal (lueur, cliquetis, cercle qui s'allume) et laisse un tour pour réagir. Plaques dans l'ordre Goutte → Racine → Enclume → Souffle : simple évacuation vers les monts Cendrechaude (nains gardegrâal), horloge −1 stade. Sinon, une partie du groupe ou des objets part vers le plan de l'Enfer, sans retour prévu.</p>
+<p><strong>Garde-fou :</strong> Alya ne peut pas être transférée sans rompre son lien au Cœur ; les PJ qui partent la laissent seule. Un test de niveau 5 suffit pour comprendre le signal avant d'agir.</p></div>
 <div class="card"><h3>La séance est trop longue</h3>
 <p>Réduis les rencontres : une seule complication par passage. Fais gagner les révélations par observation directe. Passe au Cœur (E14) dès que les révélations 3 et 4 sont établies.</p></div>
 <div class="card"><h3>La séance est trop courte</h3>
