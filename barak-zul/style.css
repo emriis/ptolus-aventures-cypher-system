@@ -44,6 +44,11 @@ li{margin:5px 0}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:15px;min-width:0}
 .card.gold{border-color:#715c3b;background:linear-gradient(145deg,#2b271f,#1c2427)}
 .card.blue{border-color:#45636a}
+.pnj-img{float:right;margin:0 0 8px 12px;width:120px;text-align:center;color:var(--muted);text-decoration:none;font-size:11px}
+.pnj-img img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line)}
+.pnj-img:hover img{border-color:#715c3b}
+.pnj-row{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0}
+.pnj-row .pnj-img{float:none;margin:0;width:110px}
 .card.green{border-color:#48674f}
 .card.red{border-color:#75483f}
 .muted,.note{color:var(--muted)}
